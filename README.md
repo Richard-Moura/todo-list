@@ -20,3 +20,5 @@ Uma aplicação simples de **Lista de Tarefas** desenvolvida em **React** com **
 - [TypeScript](https://www.typescriptlang.org/)
 - HTML5 & CSS3
 - LocalStorage do navegador
+
+  Clique para visualizar: https://richard-moura.github.io/todo-list/
