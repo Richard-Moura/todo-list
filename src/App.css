@@ -1,0 +1,153 @@
+/* Reset de margens e padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7fb; /* Fundo claro e suave */
+  color: #333; /* Cor de texto mais suave */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full screen height */
+  margin: 0;
+}
+
+/* Container principal da aplicação */
+.todo-app {
+  background-color: #ffffff; /* Fundo branco para o conteúdo */
+  width: 100%;
+  max-width: 600px; /* Largura máxima para telas grandes */
+  padding: 30px 25px;
+  border-radius: 12px; /* Bordas arredondadas */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Sombra sutil para dar profundidade */
+  text-align: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Cabeçalho */
+h1 {
+  color: #1e3a8a; /* Azul marinho */
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-transform: uppercase; /* Para dar um efeito mais "profissional" */
+}
+
+/* Estilo do campo de entrada de texto */
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #1e3a8a; /* Azul marinho */
+  border-radius: 8px;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #2563eb; /* Azul claro ao focar */
+}
+
+/* Botão Adicionar */
+button {
+  background-color: #1e3a8a; /* Azul marinho */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px; /* Distância do campo de input */
+  width: 100%;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Efeito de hover - mudança de cor quando o mouse passa por cima */
+button:hover {
+  background-color: #2563eb; /* Azul mais claro */
+  transform: translateY(-2px); /* Dá a sensação de que o botão está levantando */
+}
+
+/* Efeito de foco - quando o botão é clicado */
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(38, 132, 255, 0.5); /* Adiciona sombra azul ao focar */
+}
+
+/* Lista de tarefas */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #f9fafb; /* Fundo suave */
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0; /* Borda suave */
+  transition: transform 0.3s ease;
+}
+
+li:hover {
+  transform: scale(1.02); /* Leve efeito de escala quando passar o mouse */
+}
+
+li button {
+  background-color: #10b981; /* Verde para marcar como completo */
+  border-radius: 8px;
+  padding: 6px 12px;
+  border: none;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+li button:nth-child(2) {
+  background-color: #ef4444; /* Vermelho para remover */
+}
+
+li button:hover {
+  background-color: #34d399; /* Verde claro */
+}
+
+li button:nth-child(2):hover {
+  background-color: #f87171; /* Vermelho claro */
+}
+
+/* Tarefa marcada como concluída */
+li.completed {
+  text-decoration: line-through;
+  color: #9ca3af; /* Cinza para tarefas concluídas */
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .todo-app {
+    padding: 20px 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+}
